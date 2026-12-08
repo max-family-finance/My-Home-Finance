@@ -2,3 +2,5 @@
 textarea{font:inherit;border:1px solid #d6e3d8;border-radius:8px;padding:8px;width:100%}dialog{max-height:90vh;overflow:auto}
 
 [hidden]{display:none!important} #auth{max-width:420px;margin:40px auto;padding:24px} #auth input{display:block;width:100%;margin:8px 0 16px}
+
+.red{color:#b91c1c;font-weight:700}.pill.red{background:#fff1f2}.pill.green{font-weight:600}
