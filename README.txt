@@ -1,6 +1,2 @@
-My Home Finance — Final Update (release candidate)
-สำรอง JSON จากระบบจริงก่อนอัปเดต และเก็บไฟล์เดิมไว้
-ใช้ Firebase และ GitHub repository เดิม ไม่อัปโหลด JSON ส่วนตัว
-ทดสอบบัญชีทั้งสองและข้อมูลเดิมก่อนเริ่มแก้ไขข้อมูลจริง
-หากผิดปกติให้หยุดแก้ไขและย้อนกลับ commit เดิม
-ไม่มี push ขณะปิดแอป การแจ้งเตือนผ่านไฟล์ ICS ต้องนำเข้าเอง
+My Home Finance — release candidate
+Back up current JSON privately. Upload the ten files to pastel-blue-test, review before merging. Do not upload private JSON. Existing Firebase configuration retained. Offline UI approved by user; live authentication and sync not verified.

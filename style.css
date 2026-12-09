@@ -10,3 +10,4 @@ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}nav butt
 .schedule{border-left:4px solid #729bc5}.schedule.hold{border-left-color:#d4a650;background:#fff8e9}
 
 .filters label{margin:4px 0;flex:1;min-width:120px}.filters select{padding:10px}.filters{justify-content:flex-start}label:has(input[type=checkbox]){display:flex;align-items:center}
+[hidden]{display:none!important}
